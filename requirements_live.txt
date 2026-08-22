@@ -1,0 +1,6 @@
+# Live bot (run_live_bot.py): IB Gateway + yfinance
+ib_insync>=0.9.86
+yfinance>=0.2.0
+pytz
+pandas
+numpy
